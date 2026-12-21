@@ -1457,3 +1457,4 @@
 2026-12-12 10:28 UTC | Rate: 6.125%
 2026-12-12 10:47 UTC | Rate: 6.125%
 2026-12-15 10:38 UTC | ERROR: Could not parse rate
+2026-12-21 21:31 UTC | Rate: 6.125%
